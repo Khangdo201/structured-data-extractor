@@ -1,0 +1,8 @@
+pydantic>=2.10,<3
+openai>=1.60
+pypdf
+beautifulsoup4
+python-dotenv
+pytest
+streamlit
+json-repair

@@ -1,0 +1,5 @@
+[project]
+name = "structured-data-extractor"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.10,<3", "openai>=1.60", "pypdf", "beautifulsoup4", "python-dotenv", "pytest", "streamlit", "json-repair"]
