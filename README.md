@@ -34,3 +34,12 @@ Upload `samples/invoice_messy.pdf` in live mode. Expected total USD 22. Select s
 
 ## AI audit
 See `ai_prompt_log.md` for baseline defects and corrections. Review the code and add your own verification notes before submission.
+
+## Live Deployment
+https://khang-structured-data-extractor.streamlit.app/
+
+## Verification Results
+- Local automated tests: 6/6 passed.
+- Local and cloud OpenAI extraction: successful.
+- Simulated reflection recovery: successful after 2 attempts.
+- Simulated hard failure: routed to DLQ after 3 attempts.
